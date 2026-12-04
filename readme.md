@@ -1,6 +1,6 @@
 # SnowRunner Mod Studio — Season 19 XML Database & Browser `initial.pak` Editor
 
-[screenshots/Baner_modio_KW963_BIG_16x9.jpg]
+<img src="screenshots/Baner_modio_KW963_BIG_16x9.jpg" alt="SnowRunner Mod Studio Banner" width="100%">
 
 **SnowRunner Mod Studio (v5.0.0)** is a **100% browser-based SnowRunner XML Editor, hidden physics database, and `initial.pak` balance patcher** — updated through **Season 19 + all DLCs**.
 
@@ -24,11 +24,11 @@ No `.exe` downloads, no WinRAR manual packing, and **zero file uploads to extern
 
 | In-Game Result (GMC MH9500 + 3D Auto-Fit Crane) | Tire XML Grip & Mass Catalog (440 Tires) |
 | :---: | :---: |
-| [screenshots/GMC%20MH9500_cr.jpg] | [screenshots/2.jpg] |
+| <img src="screenshots/GMC%20MH9500_cr.jpg" alt="In-Game Result" width="100%"> | <img src="screenshots/2.jpg" alt="Tire Catalog" width="100%"> |
 
 | Season 19 Cargo Weights (69 Cargos) | Patch Queue & Build Profiles |
 | :---: | :---: |
-| [screenshots/4.jpg] | [screenshots/6.jpg] |
+| <img src="screenshots/4.jpg" alt="Cargo Reference" width="100%"> | <img src="screenshots/6.jpg" alt="Patch Queue" width="100%"> |
 
 ---
 
